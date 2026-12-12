@@ -1,15 +1,24 @@
 {
-  "last_synced": "2026-12-11T08:55:21.303Z",
+  "last_synced": "2026-12-12T05:11:49.987Z",
   "github": {
     "username": "himanshu161098",
     "profile_url": "https://github.com/himanshu161098",
     "avatar_url": "https://avatars.githubusercontent.com/u/262533773?v=4",
     "name": "Himanshu Kumar",
     "bio": "Final-year B.Tech (CSE-IT) student | Python, ML & Full-Stack Web Dev",
-    "public_repos": 5,
+    "public_repos": 6,
     "followers": 0,
     "following": 0,
     "featured_repos": [
+      {
+        "name": "PhishGuard-AI",
+        "description": "An AI-based phishing website detection system.",
+        "html_url": "https://github.com/himanshu161098/PhishGuard-AI",
+        "language": "Python",
+        "stargazers_count": 0,
+        "forks_count": 0,
+        "updated_at": "2026-12-11T13:17:56Z"
+      },
       {
         "name": "personal-portfolio",
         "description": "Himanshu Kumar - Personal Developer Portfolio with 3D WebGL visuals and automated GitHub activity sync",
@@ -56,13 +65,7 @@
         "updated_at": "2026-03-16T18:04:50Z"
       }
     ],
-    "recent_events": [
-      {
-        "type": "PushEvent",
-        "repo": "himanshu161098/personal-portfolio",
-        "created_at": "2026-11-10T03:51:45Z"
-      }
-    ]
+    "recent_events": []
   },
   "linkedin": {
     "profile_url": "https://www.linkedin.com/in/himanshu-kumar-1618hks/",

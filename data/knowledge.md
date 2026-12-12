@@ -206,6 +206,7 @@ For any academic, mathematical, or scientific problem, answers follow this clear
 
 ## 11. Recent GitHub Activity (Auto-Synced)
 <!-- GITHUB_ACTIVITY_START -->
+- **PhishGuard-AI**: An AI-based phishing website detection system. (Updated: 2026-12-11)
 - **personal-portfolio**: Himanshu Kumar - Personal Developer Portfolio with 3D WebGL visuals and automated GitHub activity sync (Updated: 2026-11-12)
 - **Prachi-AI**: Repository created on GitHub (Updated: 2026-11-02)
 - **Netfix-Sales**: Comprehensive Netflix sales data analysis and visualization utilizing Python, Pandas, and Jupyter Notebooks. (Updated: 2026-09-29)
