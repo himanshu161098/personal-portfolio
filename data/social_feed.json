@@ -1,5 +1,5 @@
 {
-  "last_synced": "2026-12-13T11:51:50.295Z",
+  "last_synced": "2026-12-14T03:20:31.534Z",
   "github": {
     "username": "himanshu161098",
     "profile_url": "https://github.com/himanshu161098",
@@ -67,6 +67,11 @@
     ],
     "recent_events": [
       {
+        "type": "PushEvent",
+        "repo": "himanshu161098/PhishGuard-AI",
+        "created_at": "2026-12-11T13:17:51Z"
+      },
+      {
         "type": "CreateEvent",
         "repo": "himanshu161098/PhishGuard-AI",
         "created_at": "2026-12-11T12:55:07Z"
@@ -90,11 +95,6 @@
         "type": "PushEvent",
         "repo": "himanshu161098/PhishGuard-AI",
         "created_at": "2026-12-12T06:39:18Z"
-      },
-      {
-        "type": "PushEvent",
-        "repo": "himanshu161098/PhishGuard-AI",
-        "created_at": "2026-12-11T18:02:52Z"
       }
     ]
   },
